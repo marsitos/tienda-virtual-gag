@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Artículos</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Hero (banner) */
+    .hero {
+      background: url("images/banner.jpg") center/cover no-repeat;
+      color: white;
+      min-height: 250px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+      padding: 20px;
+    }
+    .hero h1 {
+      font-size: 2rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px black;
+      margin-bottom: 15px;
+    }
+
+    /* Precio */
+    .price-old {
+      text-decoration: line-through;
+      color: #ccc;
+      margin-bottom: 5px;
+    }
+    .price-new {
+      color: #28a745;
+      font-weight: bold;
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    /* Badge Oferta */
+    .badge-oferta {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: red;
+      color: white;
+      font-size: 0.8rem;
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+
+    /* Card hover effect */
+    .card:hover {
+      transform: scale(1.03);
+      transition: transform 0.3s;
+    }
+
+    /* Responsive cards para móviles */
+    @media (max-width: 576px) {
+      .hero h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body class="bg-dark text-white">
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Entrega inmediata - Compra artículos de grow a garden</h1>
+    
+    <h1>Precios negociables</h1>
+    <a href="#productos" class="btn btn-info">Shop Now</a>
+  </section>
+
+  <!-- Catálogo -->
+  <div class="container py-5" id="productos">
+    <div class="row g-4">
+      <!-- Producto 1-->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/bf.png" class="card-img-top" alt="BF">
+          <div class="card-body text-center">
+            <h5 class="card-title">Shiny Butterfly</h5>
+            <p class="info">lvl 26/5.41</p>
+            <p class="price-new">$15 USD</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en el shiny Butterfly" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/bf.png" class="card-img-top" alt="BF">
+          <div class="card-body text-center">
+            <h5 class="card-title">Windy Butterfly</h5>
+            <p class="info">lvl 19/4.21</p>
+            <p class="price-new">$15 USD</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en el windy Butterfly" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/dragonfly.png" class="card-img-top" alt="DragonFly">
+          <div class="card-body text-center">
+            <h5 class="card-title">Inverted DragonFly</h5>
+            <p class="info">Lvl 47/5.46kg</p>
+            <p class="price-new">$6 USD</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en el DragonFly inverted" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/dragonfly.png" class="card-img-top" alt="DragonFly">
+          <div class="card-body text-center">
+            <h5 class="card-title">shocked DragonFly</h5>
+            <p class="info">Lvl 34/3.75 kg</p>
+            <p class="price-new">$5.50 USD</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en el DragonFly shocked" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/mimic.png" class="card-img-top" alt="Mimic octopus">
+          <div class="card-body text-center">
+            <h5 class="card-title">Rainbow Mimic octopus</h5>
+            <p class="info">Lvl 100/12.08kg</p>
+            <p class="price-new">$13 USD</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en el rainbow mimic octopus" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 4 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/fff.png" class="card-img-top" alt="French fry ferret">
+          <div class="card-body text-center">
+            <h5 class="card-title">Ascended french fry ferret</h5>
+            <p class="info">Lvl 20/3.72kg</p>
+            <p class="price-new">$15.99 USD</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en el french fry ferret Ascended" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/fff.png" class="card-img-top" alt="French fry ferret">
+          <div class="card-body text-center">
+            <h5 class="card-title">French fry ferret</h5>
+            <p class="info">Lvl 49/4.81</p>
+            <p class="price-new">$8 USD</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en el french fry ferret" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 5 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/lobster.png" class="card-img-top" alt="Lobster thermidor">
+          <div class="card-body text-center">
+            <h5 class="card-title">Giantbean Lobster thermidor</h5>
+            <p class="info">Lvl 29/3.85kg</p>
+            <p class="price-new">$9.50 USD</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en el Giantbean lobster thermidor" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Producto 6 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/spinosaurus.png" class="card-img-top" alt="Spinosaurus">
+          <div class="card-body text-center">
+            <h5 class="card-title">Corrupted Spinosaurus</h5>
+            <p class="info">Lvl 46/8.98kg</p>
+            <p class="price-new">$10</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en el Corrupted Spinosaurus" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 7 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/trex.png" class="card-img-top" alt="Trex">
+          <div class="card-body text-center">
+            <h5 class="card-title">Windy T-rex</h5>
+            <p class="info">Lvl 49/5.27kg</p>
+            <p class="price-new">$8</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en el Windy T-rex" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 8 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/Queenbee.png" class="card-img-top" alt="queen bee">
+          <div class="card-body text-center">
+            <h5 class="card-title">Shiny Queen bee</h5>
+            <p class="info">Lvl 33/4.35kg</p>
+            <p class="price-new">$4.50 USD</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en shiny queen bee" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 9 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/griffin.png" class="card-img-top" alt="griffin">
+          <div class="card-body text-center">
+            <h5 class="card-title">Griffin</h5>
+            <p class="info">Lvl 2/1.01kg</p>
+            <p class="price-new">$3 USD</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en el griffin" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 10 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/cj.png" class="card-img-top" alt="Cj">
+          <div class="card-body text-center">
+            <h5 class="card-title">Rainbow chicken jockey</h5>
+            <p class="info">Lvl 58/8.08kg</p>
+            <p class="price-new">$6 USD</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en el rainbow chicken jockey" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 11 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/CorrKit.png" class="card-img-top" alt="Corrupted Kitsune">
+          <div class="card-body text-center">
+            <h5 class="card-title">Corrupted kitsune x5</h5>
+            <p class="price-new">$4 USD</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en un corrupted kitsune" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 11 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card bg-secondary text-white shadow-sm position-relative h-100">
+          <span class="badge-oferta">Oferta</span>
+          <img src="images/capy.png" class="card-img-top" alt="Cj">
+          <div class="card-body text-center">
+            <h5 class="card-title">Capybara x5</h5>
+            <p class="price-new">$3.5 USD</p>
+            <a href="https://wa.me/+593990662391?text=Hola, estoy interesado en los capybaras" target="_blank" class="btn btn-success">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center py-3 bg-black">
+    <p>&copy; 2025 catálogo de marsitos</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
